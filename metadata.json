@@ -1,0 +1,8 @@
+{
+  "name": "LifeOS",
+  "description": "Personal AI Assistant, Goal Tracker, Diary Insights and Transaction-Aware Planning Engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

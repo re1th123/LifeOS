@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Overall layout bounds of ET are centered in the 108x108 canvas -->
+    <!-- Safe zone is within 21 to 87 on both axes -->
+
+    <!-- Left 'E' Character Components -->
+    
+    <!-- 1. Blue Lower-Left Fold of 'E' (Bottom arm, left spine, and middle arm) -->
+    <!-- Base Bottom & Middle Sweep -->
+    <path
+        android:fillColor="#2779F6"
+        android:pathData="M26,45 L26,67 C26,71.4 29.6,75 34,75 L50,75 C52.2,75 54,73.2 54,71 L54,67 C54,64.8 52.2,63 50,63 L38,63 L38,57 L46,57 C48.2,57 50,55.2 50,53 L50,49 C50,46.8 48.2,45 46,45 Z" />
+        
+    <!-- Folded Overlap Shade/Shadow for Blue Lower-Left to give 3D depth -->
+    <path
+        android:fillColor="#15000000"
+        android:pathData="M26,45 L38,45 L38,57 L26,57 Z" />
+
+    <!-- 2. Green Upper-Left Hook of 'E' (Top left spine and top arm) -->
+    <path
+        android:fillColor="#00AA4F"
+        android:pathData="M26,37 L26,45 L38,45 L38,33 L49,33 C51.2,33 53,31.2 53,29 L53,29 C53,26.8 51.2,25 49,25 L34,25 C29.6,25 26,28.6 26,33 Z" />
+
+    <!-- 3. Yellow Connecting Block between E and T -->
+    <path
+        android:fillColor="#FFBA00"
+        android:pathData="M49,25 L59,25 L59,33 L49,33 Z" />
+
+    <!-- Upper Loop shadow of Green curve -->
+    <path
+        android:fillColor="#1A000000"
+        android:pathData="M38,33 L49,33 L49,25 L38,25 Z" />
+
+
+    <!-- Right 'T' Character Components -->
+    
+    <!-- 4. Red Stem & Right Crossbar of 'T' -->
+    <path
+        android:fillColor="#E1251B"
+        android:pathData="M59,33 L67,33 L67,71 C67,73.2 68.8,75 71,75 L71,75 C73.2,75 75,73.2 75,71 L75,33 L79,33 C81.2,33 83,31.2 83,29 L83,29 C83,26.8 81.2,25 79,25 L59,25 Z" />
+
+    <!-- 5. Folded Ribbon Shadow Overlay (Diagonal Under-fold on the right 'T' stem) -->
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M59,25 L67,33 L67,25 Z" />
+
+    <!-- 6. Ribbon Edge Ambient Overlay (Long Cast Shadow across coordinates to match modern design) -->
+    <path
+        android:fillColor="#08000000"
+        android:pathData="M38,75 L82,31 L84,33 L40,77 Z" />
+
+</vector>
